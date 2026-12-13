@@ -1,0 +1,5 @@
+---
+- name: Test module to create file
+  hosts: localhost
+  roles:
+    - my_own_namespace_role

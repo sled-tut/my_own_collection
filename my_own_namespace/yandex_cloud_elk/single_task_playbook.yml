@@ -1,0 +1,8 @@
+---
+- name: Test our custom module
+  hosts: localhost
+  tasks:
+    - name: Create test.tmp in /tmp
+      my_own_module:
+        path: "/tmp/test1.tmp"
+        content: "Let's check if playbook works\n"
