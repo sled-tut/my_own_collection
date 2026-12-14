@@ -5,7 +5,7 @@
 ![](https://github.com/sled-tut/my_own_collection/blob/main/images/task4.png)
 
 ## Задание 6
-Дважды запустила плейбук с одними и теми же параметрами:
+Дважды запустила плейбук с одними и теми же параметрами. Видно, что сначала ```changed=1```, а потом ```0```:
 ![](https://github.com/sled-tut/my_own_collection/blob/main/images/task6.png)
 
 ## Задание 15
