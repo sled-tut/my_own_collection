@@ -1,7 +1,7 @@
 # Домашнее задание к занятию 6 «Создание собственных модулей»
 
 ## Задание 4
-Проверяла модуль командой ```ansible localhost -M modules/plugins -m my_own_module -a "path=/tmp/test1.tmp" -vvv```
+Проверяла модуль командой ```ansible localhost -M plugins/modules -m my_own_module -a "path=/tmp/test1.tmp" -vvv```
 ![](https://github.com/sled-tut/my_own_collection/blob/main/images/task4.png)
 
 ## Задание 6
